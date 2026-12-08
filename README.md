@@ -2,7 +2,7 @@
 
 ## 👨‍💼 Sobre mim
 
-Sou **Coordenador de Analytics** com sólida experiência em liderar equipes e projetos de dados, atuando com foco em transformação digital, inovação e resultados de negócio. 
+Sou ✱Líder de Dados, BI e Analytics** com sólida experiência em liderar equipes e projetos de dados, atuando com foco em transformação digital, inovação e resultados de negócio. 
 
 Tenho expertise em todo o ciclo de dados — desde a modelagem e integração até a visualização e apresentação de insights para diferentes públicos.
 
